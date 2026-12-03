@@ -1,18 +1,16 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=Shahil%20Ameen&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20%26%20Analytics%20Builder%20%7C%20SQL%20%7C%20Python%20%7C%20Moving%20into%20AI%20Engineering&descAlignY=53&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=Shahil%20Ameen&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=50" width="100%"/>
+
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&multiline=true&width=750&height=80&lines=Building+data+products+end+to+end+%F0%9F%9B%A0%EF%B8%8F;Learning+to+ship+production+AI+for+real+clients)](https://git.io/typing-svg)
 
+
+
 </div>
 
----
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=Shahil%20Ameen&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Business%20Analyst%20%7C%20Requirements%20%7C%20Process%20Improvement%20%7C%20Stakeholder%20Management&descAlignY=53&descAlign=50" width="100%"/>
-
----
 
 ## 👋 About Me
 
