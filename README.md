@@ -8,6 +8,12 @@
 
 ---
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=Shahil%20Ameen&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Business%20Analyst%20%7C%20Requirements%20%7C%20Process%20Improvement%20%7C%20Stakeholder%20Management&descAlignY=53&descAlign=50" width="100%"/>
+
+---
+
 ## 👋 About Me
 
 Hi, I'm **Shahil Ameen**, a London-based **MSc Business Analytics** graduate who builds end to end: designing **PostgreSQL** schemas, writing **SQL and Python**, and shipping dashboards and documentation that clients can actually use.
